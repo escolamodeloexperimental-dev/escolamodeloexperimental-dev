@@ -40,5 +40,5 @@ Atuo na concepção, arquitetura funcional e gestão de soluções tecnológicas
 
 ### 📫 Vamos Conectar?
 
-* 💼 **LinkedIn:** [linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/cláudio-henrique-da-costa-pereira-519a6160/)
+* 💼 **LinkedIn:** [linkedin.com/in/cláudio-henrique-da-costa-pereira-519a6160](https://www.linkedin.com/in/cl%C3%A1udio-henrique-da-costa-pereira-519a6160/)*
 * 💻 **Portfólio GitHub:** [github.com/escolamodeloexperimental-dev](https://github.com/escolamodeloexperimental-dev)
